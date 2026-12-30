@@ -191,7 +191,9 @@ export default async function ProductInfo({ product, locale }: Props) {
         </section>
       )}
 
-      <Disclaimer locale={loc} />
+      {['oil', 'serum', 'mask', 'lotion', 'hair_care', 'pack'].includes(product.category) && (
+        <Disclaimer locale={loc} />
+      )}
     </div>
   )
 }

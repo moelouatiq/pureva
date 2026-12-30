@@ -152,6 +152,12 @@ export function findPublicRoutinePackProduct(products: Product[]): Product | und
   )
 }
 
+// Clean a stray locale suffix accidentally stored in the French product title.
+// This is display-only: editing the catalog remains the administrator's responsibility.
+function cleanFrenchDisplayName(name: string): string {
+  return name.replace(/\s+fr$/i, '').trim()
+}
+
 export function mapPublicProductRow(row: PublicProductRow): Product {
   return {
     id: row.legacy_id || row.id,
@@ -160,7 +166,7 @@ export function mapPublicProductRow(row: PublicProductRow): Product {
       en: row.slug_en,
     },
     name: {
-      fr: row.name_fr,
+      fr: cleanFrenchDisplayName(row.name_fr),
       en: row.name_en,
     },
     shortDescription: {
