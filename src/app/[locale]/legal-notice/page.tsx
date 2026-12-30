@@ -86,8 +86,8 @@ export default async function LegalNoticePage({ params }: Props) {
           </h2>
           <p className="text-sm text-green-800/80">
             {fr
-              ? "L'identité civile et l'adresse professionnelle de l'exploitant, ainsi que le responsable de la publication, doivent être vérifiés et publiés avant l'exploitation commerciale du site. Aucun numéro d'immatriculation n'est déclaré ici."
-              : 'The operator’s legal identity and business address, and the publication director, must be verified and published before commercial operation. No business registration number is declared here.'}
+              ? "Personne indiquée comme exploitante de Pureva Cosmetics : Hasna Elouri. Son statut professionnel, son adresse de contact légalement requise et l'identité du directeur ou de la directrice de publication restent à confirmer avant l'exploitation commerciale du site. Aucun numéro d'immatriculation n'est déclaré ici."
+              : "Person identified as the operator of Pureva Cosmetics: Hasna Elouri. Her business status, legally required contact address and the identity of the publication director remain to be confirmed before commercial operation. No business registration number is declared here."}
           </p>
         </section>
 
